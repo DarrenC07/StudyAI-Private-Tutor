@@ -2,6 +2,9 @@
 
 Newest first. Each change adds 2–4 lines: date · what changed · what's verified · next step.
 
+## 2026-12-14 (README)
+- Removed the "Why I built it" section from the README. Docs only; nothing to verify beyond a read-through.
+
 ## 2026-12-14 (fresh repository)
 - Started this repository from the latest code, as one commit. StudyAI is now my learning project for LLM APIs, document parsing, RAG and evals. The earlier history lives in a private repo.
 - Verified: pytest 62 passed / 1 skipped (Postgres, needs TEST_DATABASE_URL); oxlint 0 errors; frontend build OK.

@@ -2,10 +2,6 @@
 
 An AI study tutor that works from your own lecture slides. It answers questions with page-level citations, finds the concepts you're weak on, and builds practice around them.
 
-## Why I built it
-
-I wanted to learn how AI apps work end to end: calling LLM APIs, building retrieval-augmented generation (RAG), parsing real documents, and measuring whether the output is any good. A study tutor for my own courses was a good test bed, because I could check its answers against real exams.
-
 ## Features
 
 - **Grounded chat tutor:** answers come only from your uploaded slides, with tappable [S1] citations. When a slide has a diagram, the tutor shows it inline, and an example that runs over several slides becomes one step-through viewer.
