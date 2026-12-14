@@ -1,0 +1,25 @@
+# Postgres for local development.
+# 1. Put a password of your own in a file named .env next to this one (git ignores it):
+#        STUDYAI_DB_PASSWORD=some-long-random-password
+# 2. docker compose up -d db
+# 3. In src/backend/.env set DATABASE_URL=postgresql://studyai:<that password>@localhost:5432/studyai
+# The database only accepts connections from this computer, never from other devices on your network.
+# Your data stays in the "studyai-pg" Docker volume across restarts.
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: studyai
+      POSTGRES_PASSWORD: ${STUDYAI_DB_PASSWORD:?Set STUDYAI_DB_PASSWORD in a .env file next to docker-compose.yml}
+      POSTGRES_DB: studyai
+    ports:
+      - "127.0.0.1:5432:5432"  # this computer only
+    volumes:
+      - studyai-pg:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U studyai"]
+      interval: 5s
+      retries: 10
+
+volumes:
+  studyai-pg:

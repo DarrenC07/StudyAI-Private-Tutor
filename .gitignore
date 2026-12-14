@@ -1,0 +1,53 @@
+# ---- Secrets ----
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# ---- Course material and user data (private / copyrighted: never commit) ----
+data/**
+!data/**/
+!data/**/.gitkeep
+src/backend/data/
+uploads/
+*.db
+*.sqlite
+*.sqlite3
+backups/
+src/backend/backups/
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+src/backend/static
+
+# ---- Node / front end ----
+node_modules/
+dist/
+dist-ssr/
+dev-dist/
+*.local
+*.tsbuildinfo
+npm-debug.log*
+
+# ---- Native wrappers (generated later by Capacitor) ----
+src/frontend/android/app/build/
+src/frontend/ios/App/Pods/
+
+# ---- OS / editors ----
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.swp
+*.log
+*.whl
